@@ -1,0 +1,15 @@
+# .dockerignore
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env/
+data/
+.notebook_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+.git
+.gitignore
